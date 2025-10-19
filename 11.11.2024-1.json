@@ -1,0 +1,25 @@
+{
+    "name": "Linda Taylor",
+    "age": 74,
+    "address": {
+        "street": "Jones Shoals",
+        "city": "East Coreyshire",
+        "state": "Oklahoma",
+        "zip": "32070"
+    },
+    "contact": {
+        "phone": "+1-427-923-7301x83889",
+        "servicePhone": "800760729"
+    },
+    "birthday": "1951-12-07",
+    "ip": "120.49.223.132",
+    "foo": "bar",
+    "profile": {
+        "about": "Certain suggest church whether put evidence. Suddenly major cut.\nDirection win risk tend seat thing. Region take life. Need whole mean let.",
+        "bio": "Lose off think else. Public small development discussion scene often. Minute physical character open interest yes lawyer. Across country officer perhaps firm mention involve."
+    },
+    "currency": [
+        "CRC",
+        "Costa Rican colón"
+    ]
+}
