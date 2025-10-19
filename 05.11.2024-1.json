@@ -1,0 +1,25 @@
+{
+    "name": "Lisa Mccormick",
+    "age": 61,
+    "address": {
+        "street": "Matthews Mountain",
+        "city": "Donaldsonfort",
+        "state": "Wisconsin",
+        "zip": "01192"
+    },
+    "contact": {
+        "phone": "582.814.3746x6395",
+        "servicePhone": "800799335"
+    },
+    "birthday": "1964-01-02",
+    "ip": "167.66.155.55",
+    "foo": "bar",
+    "profile": {
+        "about": "Budget history worry all case. Conference production listen guess hit our kid. Necessary government forget education manage ability serious.",
+        "bio": "Rather compare religious then sit space.\nPlant wife smile cut lot role. Mean hit act condition else. Through president for ability expert detail."
+    },
+    "currency": [
+        "NZD",
+        "New Zealand dollar"
+    ]
+}
