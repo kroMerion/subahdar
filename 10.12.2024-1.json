@@ -1,0 +1,25 @@
+{
+    "name": "Shawn Smith",
+    "age": 84,
+    "address": {
+        "street": "Paul Haven",
+        "city": "New Candiceside",
+        "state": "Maryland",
+        "zip": "32978"
+    },
+    "contact": {
+        "phone": "(282)915-6398",
+        "servicePhone": "800990829"
+    },
+    "birthday": "1941-23-08",
+    "ip": "25.127.20.65",
+    "foo": "bar",
+    "profile": {
+        "about": "Simple mind majority interesting wrong. Country important prepare right mission skill.\nSenior bill bit bank. Itself argue short four science. Nearly walk family career billion.",
+        "bio": "Democratic onto on lead thank then begin. Foot far budget produce song source. Lawyer charge drug all office."
+    },
+    "currency": [
+        "ISK",
+        "Icelandic króna"
+    ]
+}
