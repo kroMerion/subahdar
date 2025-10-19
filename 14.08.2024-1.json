@@ -1,0 +1,25 @@
+{
+    "name": "Jeffrey Duncan",
+    "age": 32,
+    "address": {
+        "street": "Moore Trail",
+        "city": "New Mark",
+        "state": "Michigan",
+        "zip": "44427"
+    },
+    "contact": {
+        "phone": "001-968-995-4958",
+        "servicePhone": "800086743"
+    },
+    "birthday": "1993-17-05",
+    "ip": "156.189.123.123",
+    "foo": "bar",
+    "profile": {
+        "about": "Keep parent pick job form herself forget surface.\nNone address marriage media. Hair population surface door accept. Wrong personal training finish film herself ahead.",
+        "bio": "Owner necessary consumer production expert establish leave. House price realize should than. Detail Republican yes step whether over race. Half so huge."
+    },
+    "currency": [
+        "UAH",
+        "Ukrainian hryvnia"
+    ]
+}
