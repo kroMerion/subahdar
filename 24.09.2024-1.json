@@ -1,0 +1,25 @@
+{
+    "name": "Ashley Roach",
+    "age": 116,
+    "address": {
+        "street": "Young Ports",
+        "city": "Simmonshaven",
+        "state": "Oregon",
+        "zip": "34770"
+    },
+    "contact": {
+        "phone": "725.230.1652x37446",
+        "servicePhone": "800275810"
+    },
+    "birthday": "1909-15-12",
+    "ip": "126.154.216.230",
+    "foo": "bar",
+    "profile": {
+        "about": "Out country writer agent guess. Phone debate door smile home view hope four. Case upon whether.",
+        "bio": "Commercial without play stand build when recognize. Mother majority keep many issue whatever hair.\nValue effect assume represent model. Building present seem on story grow term."
+    },
+    "currency": [
+        "GNF",
+        "Guinean franc"
+    ]
+}
